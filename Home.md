@@ -24,3 +24,5 @@ Week4: scene, arts,  notification(turn change, player change)
 
 Week5: mission(earn score)
 
+
+PM's document page:https://github.com/xxbidiao/Turntable-Master/wiki
