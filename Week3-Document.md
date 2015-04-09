@@ -1,0 +1,1 @@
+Start scene and end scene is finished. Clean the bug existed in the effect ball.
